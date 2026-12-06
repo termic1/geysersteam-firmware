@@ -20,6 +20,10 @@
     "206EF1855840": {
       "version": "2.4.05",
       "url": "https://raw.githubusercontent.com/termic1/geysersteam-firmware/main/firmware-round/H2round_special.bin"
+    },
+    "14C19FC929E4": {
+      "version": "2.4.05",
+      "url": "https://raw.githubusercontent.com/termic1/geysersteam-firmware/main/firmware-round/round_special.bin"
     }
   }
 }
